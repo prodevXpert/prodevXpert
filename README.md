@@ -1,173 +1,61 @@
-<h2 align="left">
-  Hi there! 👋 I'm Muhammad Shakir (prodevXpert)<br/>
-  <span style="font-weight: bold; color: #ff5733;">🔍 Senior Software Engineer · Full Stack · Cloud & Backend · Bug Slayer</span>
-</h2>
+# Muhammad Shakir
 
-<p align="left">
-  🌐 <strong>Portfolio:</strong> <a href="https://shakir.devgits.com/" target="_blank">shakir.devgits.com</a> &nbsp;|&nbsp;
-  📍 Bahawalpur, Pakistan &nbsp;|&nbsp;
-  📧 ask2shakiroffiical@gmail.com
-</p>
+**Full-Stack Software Engineer | Business Automation | AI-Assisted Development**
 
----
+### Custom software. Smarter workflows.
 
-### 🧑‍💻 About Me
+I build custom CRMs, SaaS applications, internal tools and integrations for businesses that want to replace manual work with reliable software. With nearly five years of professional engineering experience, I work across product discovery, frontend development, backend architecture, automation and deployment.
 
-Results-driven **Senior Software Engineer** with **5+ years of experience** building scalable systems, automating workflows, and shipping high-impact products for startups and enterprises.
+**Available for remote projects and full-stack or forward deployed engineering opportunities.**
 
-- ☁️ Currently at **Devticks** — Cloud infrastructure & backend systems (OpenStack, Java, distributed systems)
-- 🛠️ Previously at **Ultimate Outsourcing LTD** — Full-stack apps, PostgreSQL optimization, RESTful APIs
-- 🤖 Exploring **AI integration**, LLM-powered tooling, and Edge computing
-- 🎯 Passionate about clean architecture, DX-first tooling, and products people actually love
-- 💬 Ask me about React, Node.js, NestJS, PostgreSQL, Docker, or Cloud infra
+[Discuss your project on LinkedIn](https://www.linkedin.com/in/muhammad-shakir-267205373/) · [Email me](mailto:ask2shakirofficial@gmail.com)
 
 ---
 
-### 🏆 Key Achievements
+## What I help businesses build
 
-| | |
-|---|---|
-| 👥 **Team Leadership** | Led a team of 5, boosting code efficiency by **30%** |
-| ⚡ **Performance** | Reduced server response time by **45%** with optimized algorithms |
-| 🎨 **User Experience** | Increased user engagement by **60%** through UI improvements |
-| ✅ **Client Satisfaction** | Achieved **95%** client satisfaction across software deliveries |
+| Service | Business outcome |
+| --- | --- |
+| **Custom CRM & recruitment systems** | Connect leads, candidate pipelines, resourcing and client operations in one workflow. |
+| **SaaS & web applications** | Turn product requirements into maintainable, responsive applications and dashboards. |
+| **Business process automation** | Reduce repetitive data entry, document processing and manual reporting. |
+| **API development & integrations** | Connect existing platforms, integrate external services and improve data flow. |
 
----
+## Selected engineering experience
 
-### 💼 Experience
+- **Recruitment CRM — concept to launch:** Worked directly with the founder to design and deliver a modular CRM covering lead collection, business development, resourcing, invoicing and accounts.
+- **Workflow automation:** Developed Python tooling for structured CV extraction, role-based candidate scoring and automated lead data collection.
+- **Database performance:** Designed PostgreSQL schemas and optimized queries, improving query performance by up to 40%.
+- **Product delivery:** Built React interfaces and authenticated NestJS APIs for a healthcare application; expanded into Java payment services and production deployment.
 
-**Software Engineer — Backend & Cloud** · [Devticks](https://devticks.com) · *Jan 2026 – Present*
-> Cloud infrastructure (OpenStack Sunbeam, Canonical), Java backend services, distributed systems, infra automation
+My approach is to understand the real workflow, translate requirements into a practical architecture, ship working software and iterate with the people using it.
 
-**Software Engineer** · Ultimate Outsourcing LTD · *Feb 2022 – Dec 2025*
-> Full-stack apps, PostgreSQL schema design & query optimization (↑40% perf), RESTful APIs, system architecture
+## Explore my public projects
 
-**Full Stack Developer** · MindVista · *Apr 2024 – Dec 2024*
-> React.js UI components, API integration, frontend performance (↓25% load time)
+| Repository | Focus |
+| --- | --- |
+| [JobBoard](https://github.com/prodevXpert/JobBoard) | Full-stack job board prototype built to explore CRM-related workflows. |
+| [qbo_project](https://github.com/prodevXpert/qbo_project) | Next.js / TypeScript application project. |
+| [health_score](https://github.com/prodevXpert/health_score) | JavaScript project with separate frontend and backend components. |
 
-**Full Stack Developer** · Devops Markaz · *Sep 2022 – Mar 2023*
-> Backend logic, DB structures, code optimization
+These are public project examples; my professional client systems are described through experience rather than published wholesale.
 
-**Frontend Developer** · Native Systems · *Sep 2021 – Jan 2023*
-> React.js, dynamic UIs, cross-browser compatibility, responsive design
+## Engineering toolkit
 
----
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | React, Next.js, TypeScript, JavaScript, HTML, CSS |
+| **Backend & integrations** | Node.js, NestJS, Express, Java, Spring Boot, Python, REST APIs, JWT |
+| **Data & messaging** | PostgreSQL, MySQL, MongoDB, Redis, Kafka, TypeORM, Sequelize |
+| **Version control & delivery** | Git, GitHub, Docker, AWS, Linux, CI/CD pipeline automation |
+| **AI-assisted development & automation** | Claude Code, Cursor, agentic development workflows, Python document processing |
 
-### 📊 GitHub Stats
+## Let's work together
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prodevXpert&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=prodevXpert&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-</div>
+Building a product, modernizing your CRM or automating a repetitive business process? Let's discuss the problem, the expected outcome and a practical path to delivery.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=prodevXpert&theme=dracula&hide_border=false" height="150" alt="streak stats" />
-</div>
-
----
-
-### 🛠️ Tech Stack
-
-**Frontend**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" title="HTML5" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" title="CSS3" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" title="JavaScript" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" title="TypeScript" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" title="React.js" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" title="Next.js" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" title="Tailwind CSS" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" title="Bootstrap" />
-</div>
-
-**Backend & Databases**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" title="Node.js" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" title="Express.js" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="30" title="NestJS" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" title="Java" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" title="Python" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" title="C#" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" title="PostgreSQL" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" title="MySQL" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" title="MongoDB" />
-</div>
-
-**DevOps, Cloud & Tooling**
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" title="Docker" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" title="Git" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" title="Linux" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/openstack/openstack-original.svg" height="30" title="OpenStack" />
-  <img width="8" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" title="VS Code" />
-</div>
+**[Start a conversation on LinkedIn](https://www.linkedin.com/in/muhammad-shakir-267205373/) · [Contact me by email](mailto:ask2shakirofficial@gmail.com)**
 
 ---
+Pakistan · Open to remote collaboration
 
-### 🌱 2025–2026 Trends I'm Watching & Building With
-
-| Trend | What I'm doing with it |
-|---|---|
-| 🤖 **AI-Augmented Dev** | Integrating LLM APIs into full-stack apps and workflows |
-| ☁️ **Cloud-Native & OpenStack** | Building on Canonical/Sunbeam, distributed infrastructure |
-| ⚡ **Edge & Serverless** | Deploying on Vercel Edge & Cloudflare Workers |
-| 🧩 **Component-Driven Design** | Scalable UI systems with Radix UI + shadcn/ui |
-| 📦 **Monorepos & Turborepo** | Faster multi-package builds and shared configs |
-| 🔒 **Web Security & Auth** | OAuth 2.0, JWT hardening, OWASP best practices |
-| 🎯 **Type-Safe APIs** | tRPC + Zod for end-to-end type safety |
-
----
-
-### 🎓 Education
-
-🎓 **Bachelor's in Computer Science** · National University of Computer and Emerging Sciences (FAST) · *2017 – 2021*
-
----
-
-### 📬 Connect With Me
-
-<div align="left">
-  <a href="https://shakir.devgits.com/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=google-chrome&label=&color=4285F4&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-shakir-267205373/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
-  </a>
-  <a href="https://dev.to/prodevxpert" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Dev.to" />
-  </a>
-  <a href="mailto:ask2shakiroffiical@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
-  </a>
-</div>
-
-<br clear="both" />
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=prodevXpert&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</div>
-
-<div align="center">
-  <em>"First, solve the problem. Then, write the code." – John Johnson</em>
-</div>
